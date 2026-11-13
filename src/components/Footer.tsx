@@ -97,6 +97,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="#location" className="hover:text-[#D4AF37] transition-colors">
+                  Store Location
+                </a>
+              </li>
+              <li>
                 <a href="#journal" className="hover:text-[#D4AF37] transition-colors">
                   Journal
                 </a>
@@ -118,9 +123,19 @@ export default function Footer() {
             <ul className="space-y-3 text-xs text-[#A89E90] font-light">
               <li className="flex items-start space-x-2.5">
                 <MapPin className="w-4 h-4 text-[#C69A59] flex-shrink-0 mt-0.5" />
-                <span>
-                  Shop No. 2 Vaviya Mansion 33/257, Anand Nagar, Om Co-op HSG SOC Ltd, Nehru Road, Vakola, Santacruz (E), Mumbai 400055
-                </span>
+                <div>
+                  <span>
+                    Shop No. 2 Vaviya Mansion 33/257, Anand Nagar, Om Co-op HSG SOC Ltd, Nehru Road, Vakola, Santacruz (E), Mumbai 400055
+                  </span>
+                  <a
+                    href="https://maps.app.goo.gl/nd9u8M5uEYpEXfCT9"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block text-[#D4AF37] hover:underline text-[11px] font-medium mt-1"
+                  >
+                    View on Google Maps →
+                  </a>
+                </div>
               </li>
               <li className="flex items-center space-x-2.5">
                 <Phone className="w-4 h-4 text-[#C69A59] flex-shrink-0" />

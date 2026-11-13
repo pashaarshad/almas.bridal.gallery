@@ -27,6 +27,7 @@ export default function Navbar({ onOpenBooking, onOpenSearch }: NavbarProps) {
     { name: "Bridal Collection", href: "#collections" },
     { name: "Groom", href: "#collections" },
     { name: "Our Story", href: "#our-story" },
+    { name: "Store Location", href: "#location" },
     { name: "Journal", href: "#journal" },
     { name: "Contact", href: "#contact" },
   ];

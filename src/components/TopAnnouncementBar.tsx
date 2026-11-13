@@ -18,10 +18,15 @@ export default function TopAnnouncementBar() {
             London • Mumbai • Colombo
           </span>
           <span className="text-[#55504A]">|</span>
-          <span className="flex items-center gap-1 text-[#D4AF37] font-normal">
+          <a
+            href="https://maps.app.goo.gl/nd9u8M5uEYpEXfCT9"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1 text-[#D4AF37] hover:underline font-normal"
+          >
             <MapPin className="w-3 h-3 text-[#D4AF37]" />
             Vakola, Santacruz East, Mumbai
-          </span>
+          </a>
         </div>
 
         {/* Right Phone Contacts & Social Icons */}

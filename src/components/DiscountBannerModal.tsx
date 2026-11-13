@@ -197,7 +197,15 @@ export default function DiscountBannerModal() {
                     <p className="flex items-start gap-1.5">
                       <Store className="w-3.5 h-3.5 text-[#D4AF37] flex-shrink-0 mt-0.5" />
                       <span>
-                        <strong>Redeem At:</strong> Shop No. 2 Vaviya Mansion 33/257, Anand Nagar, Nehru Road, Vakola, Santacruz (E), Mumbai 400055
+                        <strong>Redeem At:</strong> Shop No. 2 Vaviya Mansion 33/257, Anand Nagar, Nehru Road, Vakola, Santacruz (E), Mumbai 400055{" "}
+                        <a
+                          href="https://maps.app.goo.gl/nd9u8M5uEYpEXfCT9"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-[#D4AF37] underline font-semibold ml-1 inline-block"
+                        >
+                          (Open in Google Maps)
+                        </a>
                       </span>
                     </p>
                     <p className="flex items-center gap-1.5">

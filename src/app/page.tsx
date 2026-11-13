@@ -8,6 +8,7 @@ import ValueProposition from "../components/ValueProposition";
 import FeaturedCollections from "../components/FeaturedCollections";
 import OurStorySection from "../components/OurStorySection";
 import ConsultationBanner from "../components/ConsultationBanner";
+import StoreLocationSection from "../components/StoreLocationSection";
 import JournalSection from "../components/JournalSection";
 import Footer from "../components/Footer";
 import ConsultationModal from "../components/ConsultationModal";
@@ -66,10 +67,13 @@ export default function Home() {
         onOpenBooking={() => setBookingOpen(true)}
       />
 
-      {/* 8. From Our Journal Section */}
+      {/* 8. Mumbai Store Google Maps Location & Directions */}
+      <StoreLocationSection />
+
+      {/* 9. From Our Journal Section */}
       <JournalSection />
 
-      {/* 9. Luxury Obsidian & Gold Footer */}
+      {/* 10. Luxury Obsidian & Gold Footer */}
       <Footer />
 
       {/* Modals & Dialogs */}
