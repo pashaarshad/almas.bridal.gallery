@@ -153,8 +153,8 @@ export default function Footer() {
               </li>
               <li className="flex items-center space-x-2.5">
                 <Mail className="w-4 h-4 text-[#C69A59] flex-shrink-0" />
-                <a href="mailto:info@almasbridalgallery.com" className="hover:text-[#D4AF37] transition-colors">
-                  info@almasbridalgallery.com
+                <a href="mailto:almascoutureofficial@gmail.com" className="hover:text-[#D4AF37] transition-colors">
+                  almascoutureofficial@gmail.com
                 </a>
               </li>
             </ul>
