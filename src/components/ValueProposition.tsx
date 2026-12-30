@@ -47,7 +47,7 @@ export default function ValueProposition() {
                   <h2 className="text-xs sm:text-sm font-semibold tracking-wider uppercase text-[#2B2622]">
                     {item.title}
                   </h2>
-                  <p className="text-[11px] text-[#7A7268] mt-0.5 line-clamp-1">
+                  <p className="text-[11px] text-[#7A7268] mt-0.5 leading-snug">
                     {item.description}
                   </p>
                 </div>

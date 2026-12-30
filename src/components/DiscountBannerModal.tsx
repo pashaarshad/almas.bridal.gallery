@@ -34,16 +34,33 @@ export default function DiscountBannerModal() {
     preferredCity: "Mumbai (Vakola, Santacruz East)",
   });
 
-  // Automatically show the popup after 3 seconds on initial visit, unless previously dismissed
+  // Automatically show the popup after 4 seconds on initial visit, unless claimed or dismissed this session
   useEffect(() => {
-    const hasSeen = localStorage.getItem("almas_10_claimed");
-    if (!hasSeen) {
+    const hasClaimed = localStorage.getItem("almas_10_claimed");
+    const hasDismissed = sessionStorage.getItem("almas_10_dismissed");
+    if (!hasClaimed && !hasDismissed) {
       const timer = setTimeout(() => {
         setIsOpen(true);
-      }, 3500);
+      }, 4000);
       return () => clearTimeout(timer);
     }
   }, []);
+
+  const handleDismiss = () => {
+    setIsOpen(false);
+    sessionStorage.setItem("almas_10_dismissed", "true");
+  };
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        handleDismiss();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isOpen]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -111,13 +128,19 @@ export default function DiscountBannerModal() {
 
       {/* Main Luxury Modal */}
       {isOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fadeIn">
-          <div className="bg-[#FAF7F2] border-2 border-[#D4AF37]/60 rounded-3xl max-w-xl w-full max-h-[94vh] overflow-y-auto shadow-2xl relative p-6 sm:p-8">
-            
+        <div
+          onClick={handleDismiss}
+          className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fadeIn"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="bg-[#FAF7F2] border-2 border-[#D4AF37]/60 rounded-3xl max-w-xl w-full max-h-[94vh] overflow-y-auto shadow-2xl relative p-6 sm:p-8"
+          >
             {/* Close Button */}
             <button
-              onClick={() => setIsOpen(false)}
-              className="absolute top-4 right-4 p-2 text-[#63594C] hover:text-[#111111] rounded-full hover:bg-[#EFE8DD] transition-colors z-10"
+              type="button"
+              onClick={handleDismiss}
+              className="absolute top-4 right-4 p-2 text-[#63594C] hover:text-[#111111] rounded-full hover:bg-[#EFE8DD] transition-colors z-20 cursor-pointer"
               aria-label="Close dialog"
             >
               <X className="w-5 h-5" />
@@ -232,7 +255,8 @@ export default function DiscountBannerModal() {
                   </button>
 
                   <button
-                    onClick={() => setIsOpen(false)}
+                    type="button"
+                    onClick={handleDismiss}
                     className="border border-[#443B33] text-[#443B33] hover:bg-[#443B33] hover:text-white px-6 py-3 rounded-xl text-xs uppercase tracking-widest font-medium transition-colors"
                   >
                     Close & Keep Browsing

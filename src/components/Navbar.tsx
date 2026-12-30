@@ -27,7 +27,7 @@ export default function Navbar({ onOpenBooking, onOpenSearch }: NavbarProps) {
     { name: "Collections", href: "#collections" },
     { name: "Reels", href: "#reels" },
     { name: "Our Story", href: "#our-story" },
-    { name: "Store Location", href: "#location" },
+    { name: "Location", href: "#location" },
     { name: "Journal", href: "#journal" },
     { name: "Contact", href: "#contact" },
   ];
@@ -56,12 +56,12 @@ export default function Navbar({ onOpenBooking, onOpenSearch }: NavbarProps) {
           </Link>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden md:flex items-center space-x-7 lg:space-x-9">
+          <nav className="hidden md:flex items-center space-x-5 lg:space-x-6">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-xs uppercase tracking-[0.16em] text-[#3A3530] hover:text-[#B88846] transition-colors relative py-1 font-medium group"
+                className="whitespace-nowrap text-[11px] lg:text-xs uppercase tracking-[0.14em] text-[#3A3530] hover:text-[#B88846] transition-colors relative py-1 font-medium group"
               >
                 {link.name}
                 <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-[#B88846] transition-all duration-300 group-hover:w-full" />
@@ -70,7 +70,7 @@ export default function Navbar({ onOpenBooking, onOpenSearch }: NavbarProps) {
           </nav>
 
           {/* Right Action Icons & CTA */}
-          <div className="hidden sm:flex items-center space-x-5">
+          <div className="hidden sm:flex items-center space-x-4 flex-shrink-0">
             <button
               onClick={onOpenSearch}
               aria-label="Search Collection"
@@ -81,7 +81,7 @@ export default function Navbar({ onOpenBooking, onOpenSearch }: NavbarProps) {
 
             <button
               onClick={onOpenBooking}
-              className="bg-[#C69A59] hover:bg-[#B38747] text-white px-5 py-2.5 rounded text-xs uppercase tracking-widest font-medium transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
+              className="whitespace-nowrap bg-[#C69A59] hover:bg-[#B38747] text-white px-5 py-2.5 rounded text-xs uppercase tracking-widest font-medium transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
             >
               Book Appointment
             </button>
