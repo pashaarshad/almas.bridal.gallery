@@ -53,7 +53,7 @@ export default function JournalSection() {
       excerpt: "Step inside an unforgettable royal celebration held amidst the desert palaces of the Emirates and heritage palaces of Rajasthan.",
       content: `Real bride Farah and groom Tariq chose ALMAS BRIDAL GALLERY to create their three-day wedding wardrobe.
 
-From their private consultation at our Dubai atelier to the grand sunset pheras in Udaipur, every drape of Farah's customized champagne lehenga sparkled under palace chandeliers. 
+From their private consultation at our Vakola, Santacruz East boutique in Mumbai to the grand sunset wedding celebrations, every drape of Farah's customized champagne lehenga sparkled under palace chandeliers. 
 
 "The team at Almas didn't just design my wedding outfit; they captured the exact dream I have had since childhood," shares Farah.`,
     },

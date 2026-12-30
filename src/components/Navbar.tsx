@@ -24,8 +24,8 @@ export default function Navbar({ onOpenBooking, onOpenSearch }: NavbarProps) {
 
   const navLinks = [
     { name: "Home", href: "#hero" },
-    { name: "Bridal Collection", href: "#collections" },
-    { name: "Groom", href: "#collections" },
+    { name: "Collections", href: "#collections" },
+    { name: "Reels", href: "#reels" },
     { name: "Our Story", href: "#our-story" },
     { name: "Store Location", href: "#location" },
     { name: "Journal", href: "#journal" },

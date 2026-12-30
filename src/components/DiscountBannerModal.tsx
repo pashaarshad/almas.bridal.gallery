@@ -211,7 +211,7 @@ export default function DiscountBannerModal() {
                     <p className="flex items-center gap-1.5">
                       <Phone className="w-3.5 h-3.5 text-[#D4AF37] flex-shrink-0" />
                       <span>
-                        <strong>Store Contacts:</strong> +91 90046 56157 / +91 98922 74267
+                        <strong>Store Contacts:</strong> +91 90046 56157 / +91 86550 71053 / +91 98922 74267
                       </span>
                     </p>
                     <p className="flex items-center gap-1.5 text-[#A89C8C] text-[10px]">
@@ -334,9 +334,11 @@ export default function DiscountBannerModal() {
                         className="w-full bg-white border border-[#D5C6AF] rounded-lg px-3.5 py-2.5 text-xs text-[#201C18] focus:outline-none focus:border-[#C69A59]"
                       >
                         <option value="Bridal Lehenga Couture">Bridal Lehenga Couture</option>
+                        <option value="Ivory & Silver Nikah Edit">Ivory &amp; Silver Nikah Edit</option>
+                        <option value="Pastel Sage / Engagement Gown">Pastel Sage / Engagement Gown</option>
+                        <option value="Reception & Sangeet Couture">Reception &amp; Sangeet Couture</option>
                         <option value="Groom Sherwani Collection">Groom Sherwani Collection</option>
-                        <option value="Reception Evening Gowns">Reception Evening Gowns</option>
-                        <option value="Couple Matching Wardrobe">Couple Matching Wardrobe</option>
+                        <option value="Custom Colour, Size & Cut">Custom Colour, Size &amp; Cut</option>
                       </select>
                     </div>
 
@@ -350,8 +352,8 @@ export default function DiscountBannerModal() {
                         className="w-full bg-white border border-[#D5C6AF] rounded-lg px-3.5 py-2.5 text-xs text-[#201C18] focus:outline-none focus:border-[#C69A59]"
                       >
                         <option value="Mumbai (Vakola, Santacruz East)">Mumbai (Vakola, Santacruz East)</option>
-                        <option value="London Studio (Trunk Show)">London Studio (Trunk Show)</option>
-                        <option value="Colombo / Dubai Atelier">Colombo / Dubai Atelier</option>
+                        <option value="London Studio">London Studio</option>
+                        <option value="Colombo Atelier">Colombo Atelier</option>
                       </select>
                     </div>
                   </div>

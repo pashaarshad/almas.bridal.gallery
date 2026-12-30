@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://almasbridalgallery.com"),
-  title: "ALMAS BRIDAL GALLERY | Luxury Bridal Couture Dubai",
-  description: "A Story of You. Timeless handcrafted luxury bridal lehengas, groom sherwanis, and reception couture for life's most unforgettable moments.",
+  metadataBase: new URL("https://www.almasofficial.in"),
+  title: "ALMAS BRIDAL GALLERY | Luxury Bridal Couture Mumbai • London • Colombo",
+  description: "27 Years of Timeless Elegance. Handcrafted luxury bridal lehengas, ivory Nikah edits, heirloom dupattas, groom sherwanis, and bespoke couture tailored in any colour, size, and cut.",
   icons: {
     icon: "/logos/icon-02.png",
   },
   openGraph: {
     title: "ALMAS BRIDAL GALLERY | Luxury Bridal Couture",
-    description: "Timeless designs for life's most beautiful moments.",
-    url: "https://almasbridalgallery.com",
+    description: "27 Years of Timeless Elegance — London | Mumbai | Colombo.",
+    url: "https://www.almasofficial.in",
     siteName: "ALMAS Bridal Gallery",
     images: [
       {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
         alt: "ALMAS Bridal Gallery Luxury Couture",
       },
     ],
-    locale: "en_US",
+    locale: "en_IN",
     type: "website",
   },
 };

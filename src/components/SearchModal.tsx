@@ -20,38 +20,62 @@ export default function SearchModal({
   if (!isOpen) return null;
 
   const quickSuggestions = [
-    "Golden Champagne Lehenga",
-    "Royal Velvet Sherwani",
-    "Reception Rose Gold Gowns",
-    "Zardozi Bridal Veils",
-    "Polki Jewellery Styling",
-    "Dubai Atelier Consultation",
+    "Champagne Fringe Dupatta",
+    "Royal Burgundy Lehenga",
+    "Ivory Nikah",
+    "Pastel Sage",
+    "Reception Gown",
+    "Sherwani",
   ];
 
   const searchItems = [
     {
-      title: "Royal Crimson Bridal Lehenga",
+      title: "Heirloom Ivory & Champagne Fringe Dupatta",
+      category: "Dupatta Craft",
+      tag: "Viral 14.1K Likes • Kiran Zardozi Border",
+      image: "/images/reels/reel-champagne-fringe.jpg",
+    },
+    {
+      title: "Royal Burgundy & Crimson Veil Bridal Lehenga",
       category: "Bridal Collection",
-      tag: "Heritage Zardozi",
+      tag: "Emerald Kundan & Heritage Zardozi",
       image: "/images/bridal-collection.jpg",
+    },
+    {
+      title: "Exclusively Bridal — Mumbai Boutique Edit",
+      category: "Bridal Collection",
+      tag: "Real Shoot • Deep Burgundy & Blush Veil",
+      image: "/images/reels/real-mumbai-burgundy.jpg",
+    },
+    {
+      title: "Ivory & Silver Nikah Bridal Edit",
+      category: "Ivory & Nikah",
+      tag: "Pearl Cuffs & Sheer Net Dupatta",
+      image: "/images/journal-trends.jpg",
+    },
+    {
+      title: "Pastel Sage Pearl Nikah & Engagement Gown",
+      category: "Nikah & Pastel",
+      tag: "Custom Colour, Size & Cut Tailoring",
+      image: "/images/london-to-mumbai.webp",
+    },
+    {
+      title: "Coral-Rose & Blush Reception Gown",
+      category: "Reception Collection",
+      tag: "Crystal Couture & Scalloped Border",
+      image: "/images/reception-collection.jpg",
+    },
+    {
+      title: "Champagne Sequined Bridal Lehenga",
+      category: "Hero Showcase",
+      tag: "27 Years London Heritage • Mumbai Boutique",
+      image: "/images/hero-bride.jpg",
     },
     {
       title: "Ivory & Champagne Silk Sherwani",
       category: "Groom Collection",
-      tag: "Royal Brocade",
+      tag: "Royal Brocade & Safa",
       image: "/images/groom-collection.jpg",
-    },
-    {
-      title: "Rose Gold Embellished Reception Gown",
-      category: "Reception Collection",
-      tag: "Crystal Couture",
-      image: "/images/reception-collection.jpg",
-    },
-    {
-      title: "Imperial Gold Veiled Bride",
-      category: "Hero Showcase",
-      tag: "Signature Masterpiece",
-      image: "/images/hero-bride.jpg",
     },
   ];
 

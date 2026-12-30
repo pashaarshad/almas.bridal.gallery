@@ -70,6 +70,10 @@ export default function StoreLocationSection() {
                     <Phone className="w-3 h-3 text-[#D4AF37]" />
                     <span>+91 90046 56157</span>
                   </a>
+                  <a href="tel:+918655071053" className="hover:text-[#D4AF37] transition-colors flex items-center gap-1">
+                    <Phone className="w-3 h-3 text-[#D4AF37]" />
+                    <span>+91 86550 71053</span>
+                  </a>
                   <a href="tel:+919892274267" className="hover:text-[#D4AF37] transition-colors flex items-center gap-1">
                     <Phone className="w-3 h-3 text-[#D4AF37]" />
                     <span>+91 98922 74267</span>

@@ -1,29 +1,29 @@
 "use client";
 
 import React from "react";
-import { Gem, Crown, Heart, Star } from "lucide-react";
+import { Gem, Crown, Scissors, Star } from "lucide-react";
 
 export default function ValueProposition() {
   const values = [
     {
-      icon: Gem,
-      title: "Premium Craftsmanship",
-      description: "Artisanal hand-embroidery and rare fabrics",
-    },
-    {
       icon: Crown,
-      title: "Exclusive Collections",
-      description: "One-of-a-kind bespoke couture ensembles",
+      title: "27 Years Heritage",
+      description: "London legacy now in Mumbai & Colombo",
     },
     {
-      icon: Heart,
-      title: "Personalized Consultation",
-      description: "One-on-one styling with master couturiers",
+      icon: Scissors,
+      title: "Any Colour, Size & Cut",
+      description: "Custom tailored for every bride & celebration",
+    },
+    {
+      icon: Gem,
+      title: "Artisan Craftsmanship",
+      description: "Hand-embroidered zardozi, pearls & kiran",
     },
     {
       icon: Star,
-      title: "A Forever Experience",
-      description: "Creating memories cherished for generations",
+      title: "Private VIP Fittings",
+      description: "One-on-one styling at Vakola, Santacruz (E)",
     },
   ];
 

@@ -3,21 +3,74 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, Phone, Mail, ShieldCheck } from "lucide-react";
+import { MapPin, Phone, Mail, ShieldCheck, ExternalLink, Globe } from "lucide-react";
+
+const InstagramGlyph = ({ className = "w-4 h-4" }: { className?: string }) => (
+  <svg className={`${className} fill-current`} viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+  </svg>
+);
 
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-[#0D0D0D] text-[#ECE6DC] border-t border-[#24211D] relative overflow-hidden">
-      
+    <footer
+      id="contact"
+      className="bg-[#0D0D0D] text-[#ECE6DC] border-t border-[#24211D] relative overflow-hidden"
+    >
       {/* Subtle background ambient gold glow */}
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#D4AF37]/5 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-14 lg:pb-20 relative z-10">
+        {/* Prominent Visible Instagram Banner Inside Footer */}
+        <div className="mb-12 rounded-2xl border border-[#D4AF37]/40 bg-gradient-to-r from-[#1A120E] via-[#261614] to-[#1A120E] p-5 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-5 shadow-xl">
+          <div className="flex items-center gap-4 text-center sm:text-left">
+            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#F58529] via-[#DD2A7B] to-[#8134AF] p-[2px] flex-shrink-0 shadow-lg">
+              <div className="w-full h-full rounded-[10px] bg-[#140F0C] flex items-center justify-center text-[#F5DE9C]">
+                <InstagramGlyph className="w-6 h-6" />
+              </div>
+            </div>
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] font-semibold">
+                Official Instagram • 1.7K+ Followers • 98+ Posts &amp; Reels
+              </p>
+              <a
+                href="https://www.instagram.com/almas.bridal.gallery/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-serif text-xl sm:text-2xl text-white hover:text-[#F5DE9C] transition-colors inline-flex items-center gap-1.5"
+              >
+                <span>instagram.com/almas.bridal.gallery</span>
+                <ExternalLink className="w-4 h-4 text-[#D4AF37]" />
+              </a>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="https://www.instagram.com/almas.bridal.gallery/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-gradient-to-r from-[#C69A59] via-[#D4AF37] to-[#B38747] hover:brightness-110 text-[#140F0A] px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-bold transition-all shadow-md"
+            >
+              <InstagramGlyph className="w-4 h-4" />
+              <span>Follow @almas.bridal.gallery</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="https://wa.me/919004656157?s=t"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 border border-[#3E352C] hover:border-[#25D366] text-[#E8DCCB] hover:text-[#34D399] px-4 py-2.5 rounded-full text-xs uppercase tracking-widest font-medium transition-colors"
+            >
+              <Phone className="w-3.5 h-3.5" />
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 items-start">
-          
-          {/* Column 1: Logo, Tagline, Socials (lg:col-span-4) */}
+          {/* Column 1: Logo, Tagline, Visible Social Links (lg:col-span-4) */}
           <div className="lg:col-span-4 space-y-6">
-            {/* Logo image in gold */}
             <div className="relative h-14 w-56">
               <Image
                 src="/logos/logo-gold-bright.png"
@@ -27,45 +80,40 @@ export default function Footer() {
               />
             </div>
 
-            {/* Tagline */}
             <p className="text-xs uppercase tracking-[0.25em] text-[#C69A59] font-medium">
               Brides • Dreams • Forever
             </p>
 
             <p className="text-xs text-[#9E9589] font-light max-w-sm leading-relaxed">
-              27 Years of Timeless Elegance. Bespoke luxury bridal & groom couture across London, Mumbai, and Colombo.
+              27 Years of Timeless Elegance. Bespoke luxury bridal &amp; groom couture across London, Mumbai, and Colombo — tailored in any colour, size, and cut.
             </p>
 
-            {/* Social Icons matching screenshot */}
-            <div className="flex items-center space-x-4 pt-2">
+            {/* Visible Handle Links */}
+            <div className="space-y-2.5 pt-1 text-xs">
               <a
                 href="https://www.instagram.com/almas.bridal.gallery/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="w-8 h-8 rounded-full border border-[#2D2A26] flex items-center justify-center text-[#B0A696] hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors"
+                className="flex items-center gap-2.5 text-[#F5DE9C] hover:text-white transition-colors font-medium group"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                </svg>
+                <span className="w-8 h-8 rounded-full border border-[#D4AF37]/60 bg-[#1B1410] flex items-center justify-center text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-[#140F0A] transition-colors">
+                  <InstagramGlyph className="w-4 h-4" />
+                </span>
+                <span>@almas.bridal.gallery</span>
+                <ExternalLink className="w-3 h-3 opacity-70" />
               </a>
+
               <a
-                href="#"
-                aria-label="Facebook"
-                className="w-8 h-8 rounded-full border border-[#2D2A26] flex items-center justify-center text-[#B0A696] hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors"
+                href="https://www.almasofficial.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2.5 text-[#C8BCAE] hover:text-[#D4AF37] transition-colors"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                </svg>
-              </a>
-              <a
-                href="#"
-                aria-label="YouTube"
-                className="w-8 h-8 rounded-full border border-[#2D2A26] flex items-center justify-center text-[#B0A696] hover:text-[#D4AF37] hover:border-[#D4AF37] transition-colors"
-              >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                </svg>
+                <span className="w-8 h-8 rounded-full border border-[#2D2A26] flex items-center justify-center text-[#C69A59]">
+                  <Globe className="w-4 h-4" />
+                </span>
+                <span>www.almasofficial.in</span>
+                <ExternalLink className="w-3 h-3 opacity-60" />
               </a>
             </div>
           </div>
@@ -87,8 +135,8 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#collections" className="hover:text-[#D4AF37] transition-colors">
-                  Groom
+                <a href="#reels" className="hover:text-[#D4AF37] transition-colors">
+                  Couture Reels
                 </a>
               </li>
               <li>
@@ -107,7 +155,10 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <Link href="/admin" className="text-[#D4AF37] hover:underline flex items-center gap-1 font-medium">
+                <Link
+                  href="/admin"
+                  className="text-[#D4AF37] hover:underline flex items-center gap-1 font-medium"
+                >
                   <ShieldCheck className="w-3.5 h-3.5" />
                   <span>Admin Panel</span>
                 </Link>
@@ -115,7 +166,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 3: Get in Touch & Mumbai Flagship Store Details (lg:col-span-3) */}
+          {/* Column 3: Mumbai Flagship Boutique Details (lg:col-span-3) */}
           <div className="lg:col-span-3 space-y-4">
             <h3 className="font-cinzel text-sm uppercase tracking-[0.2em] text-[#F3EEE6] font-semibold">
               Mumbai Boutique
@@ -143,24 +194,27 @@ export default function Footer() {
                   <a href="tel:+919004656157" className="hover:text-[#D4AF37] transition-colors">
                     +91 90046 56157
                   </a>
-                  <a href="tel:+919892274267" className="hover:text-[#D4AF37] transition-colors">
-                    +91 98922 74267
-                  </a>
                   <a href="tel:+918655071053" className="hover:text-[#D4AF37] transition-colors">
                     +91 86550 71053
+                  </a>
+                  <a href="tel:+919892274267" className="hover:text-[#D4AF37] transition-colors">
+                    +91 98922 74267
                   </a>
                 </div>
               </li>
               <li className="flex items-center space-x-2.5">
                 <Mail className="w-4 h-4 text-[#C69A59] flex-shrink-0" />
-                <a href="mailto:almascoutureofficial@gmail.com" className="hover:text-[#D4AF37] transition-colors">
+                <a
+                  href="mailto:almascoutureofficial@gmail.com"
+                  className="hover:text-[#D4AF37] transition-colors break-all"
+                >
                   almascoutureofficial@gmail.com
                 </a>
               </li>
             </ul>
 
             <div className="pt-1 text-[11px] text-[#A69784] leading-relaxed">
-              Global Ateliers: London • Mumbai • Colombo • Dubai
+              Global Ateliers: London • Mumbai • Colombo
             </div>
           </div>
 
@@ -175,21 +229,33 @@ export default function Footer() {
               />
             </div>
           </div>
-
         </div>
 
         {/* Bottom Sub-footer */}
         <div className="mt-14 pt-8 border-t border-[#221F1B] flex flex-col sm:flex-row justify-between items-center text-[11px] text-[#736B5F] font-light gap-4">
           <p>© 2026 ALMAS BRIDAL GALLERY. All Rights Reserved.</p>
-          <div className="flex space-x-6">
+          <div className="flex flex-wrap justify-center gap-6">
+            <a
+              href="https://www.instagram.com/almas.bridal.gallery/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#D4AF37] hover:underline font-medium"
+            >
+              Instagram: @almas.bridal.gallery
+            </a>
             <Link href="/admin" className="hover:text-[#D4AF37] transition-colors">
               Store Manager Portal
             </Link>
-            <a href="#" className="hover:text-[#D4AF37] transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-[#D4AF37] transition-colors">Terms of Service</a>
+            <a
+              href="https://maps.app.goo.gl/nd9u8M5uEYpEXfCT9"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#D4AF37] transition-colors"
+            >
+              Directions
+            </a>
           </div>
         </div>
-
       </div>
     </footer>
   );

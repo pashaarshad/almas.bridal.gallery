@@ -42,7 +42,7 @@ export default function OurStorySection({ onOpenBooking }: OurStorySectionProps)
             </p>
 
             <p className="text-sm sm:text-base text-[#554D45] font-light leading-relaxed">
-              From our flagship studio in Dubai to royal brides worldwide, each creation is meticulously shaped by master artisans using heritage embroidery traditions passed down through centuries.
+              Celebrating 27 years of timeless elegance across London, Mumbai, and Colombo — now welcoming brides to our flagship boutique in Vakola, Santacruz East, Mumbai. Each creation is meticulously shaped by master artisans in any colour, size, and cut.
             </p>
 
             {/* Button */}
@@ -76,7 +76,7 @@ export default function OurStorySection({ onOpenBooking }: OurStorySectionProps)
                 &ldquo;Where tradition meets eternal couture elegance.&rdquo;
               </p>
               <p className="text-[10px] uppercase tracking-widest text-[#998A76] mt-1">
-                Dubai • Atelier
+                London • Mumbai • Colombo
               </p>
             </div>
           </div>

@@ -24,7 +24,7 @@ export async function POST(request: NextRequest) {
       email: email.trim().toLowerCase(),
       weddingDate: weddingDate || null,
       coutureType: coutureType || "Bridal Lehenga",
-      consultationType: consultationType || "Dubai Atelier (In-Person)",
+      consultationType: consultationType || "Mumbai Flagship Store (Vakola, Santacruz East)",
       message: message ? message.trim() : "",
       status: "pending",
       createdAt: new Date(),

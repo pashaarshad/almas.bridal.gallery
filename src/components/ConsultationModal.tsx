@@ -153,7 +153,7 @@ export default function ConsultationModal({ isOpen, onClose }: ConsultationModal
                     required
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="+971 50 123 4567"
+                    placeholder="+91 90046 56157"
                     className="w-full bg-white border border-[#D5C6AF] rounded px-3.5 py-2.5 text-xs text-[#201C18] focus:outline-none focus:border-[#C69A59]"
                   />
                 </div>
@@ -198,10 +198,12 @@ export default function ConsultationModal({ isOpen, onClose }: ConsultationModal
                     className="w-full bg-white border border-[#D5C6AF] rounded px-3.5 py-2.5 text-xs text-[#201C18] focus:outline-none focus:border-[#C69A59]"
                   >
                     <option value="Bridal Lehenga">Bridal Lehenga</option>
+                    <option value="Ivory & Silver Nikah Edit">Ivory &amp; Silver Nikah Edit</option>
+                    <option value="Pastel Sage / Engagement Gown">Pastel Sage / Engagement Gown</option>
+                    <option value="Heirloom Fringe Dupatta">Heirloom Fringe Dupatta</option>
+                    <option value="Reception / Sangeet Gown">Reception / Sangeet Gown</option>
                     <option value="Groom Sherwani">Groom Sherwani</option>
-                    <option value="Couple Ensemble">Couple Matching Ensemble</option>
-                    <option value="Reception Gown">Reception Gown / Outfit</option>
-                    <option value="Custom Bespoke Couture">Custom Bespoke Couture</option>
+                    <option value="Custom Colour, Size & Cut">Custom Colour, Size &amp; Cut</option>
                   </select>
                 </div>
 
@@ -216,8 +218,8 @@ export default function ConsultationModal({ isOpen, onClose }: ConsultationModal
                   >
                     <option value="Mumbai Flagship Store (Vakola, Santacruz East)">Mumbai Store (Vakola, Santacruz East)</option>
                     <option value="Virtual Video Consultation">Virtual Video Consultation (Worldwide)</option>
-                    <option value="London VIP Trunk Show">London VIP Trunk Show</option>
-                    <option value="Dubai Atelier Consultation">Dubai Atelier Consultation</option>
+                    <option value="London Studio">London Studio</option>
+                    <option value="Colombo Atelier">Colombo Atelier</option>
                   </select>
                 </div>
               </div>

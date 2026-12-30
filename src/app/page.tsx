@@ -6,6 +6,7 @@ import Navbar from "../components/Navbar";
 import HeroSection from "../components/HeroSection";
 import ValueProposition from "../components/ValueProposition";
 import FeaturedCollections from "../components/FeaturedCollections";
+import InstagramReelsShowcase from "../components/InstagramReelsShowcase";
 import OurStorySection from "../components/OurStorySection";
 import ConsultationBanner from "../components/ConsultationBanner";
 import StoreLocationSection from "../components/StoreLocationSection";
@@ -57,7 +58,12 @@ export default function Home() {
         onSelectItem={(item) => setSelectedItem(item)}
       />
 
-      {/* 6. Our Story Section */}
+      {/* 6. Curated Couture Reels & Motion Lookbook (@almas.bridal.gallery) */}
+      <InstagramReelsShowcase
+        onBookFitting={() => setBookingOpen(true)}
+      />
+
+      {/* 7. Our Story Section */}
       <OurStorySection
         onOpenBooking={() => setBookingOpen(true)}
       />

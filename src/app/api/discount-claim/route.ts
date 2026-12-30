@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
       discount: "10% OFF",
       storeLocations: [
         "Shop No. 2 Vaviya Mansion 33/257, Anand Nagar, Nehru Road, Vakola, Santacruz (E), Mumbai 400055",
-        "London Studio / Dubai Atelier",
+        "London Studio / Colombo Atelier",
       ],
       status: "CLAIMED", // CLAIMED -> VERIFIED / REDEEMED / REJECTED
       redeemedAt: null,
