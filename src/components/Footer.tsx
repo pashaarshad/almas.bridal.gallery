@@ -20,7 +20,7 @@ export default function Footer() {
       {/* Subtle background ambient gold glow */}
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#D4AF37]/5 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-14 lg:pb-20 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-28 lg:pt-14 lg:pb-28 relative z-10">
         {/* Prominent Visible Instagram Banner Inside Footer */}
         <div className="mb-12 rounded-2xl border border-[#D4AF37]/40 bg-gradient-to-r from-[#1A120E] via-[#261614] to-[#1A120E] p-5 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-5 shadow-xl">
           <div className="flex items-center gap-4 text-center sm:text-left">

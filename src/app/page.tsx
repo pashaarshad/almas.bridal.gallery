@@ -53,14 +53,14 @@ export default function Home() {
       {/* 4. Four Badges Value Proposition */}
       <ValueProposition />
 
-      {/* 5. Featured Collections Cards */}
-      <FeaturedCollections
-        onSelectItem={(item) => setSelectedItem(item)}
-      />
-
-      {/* 6. Curated Couture Reels & Motion Lookbook (@almas.bridal.gallery) */}
+      {/* 5. Live Couture Video Showcase (Real Downloaded Instagram Reels) */}
       <InstagramReelsShowcase
         onBookFitting={() => setBookingOpen(true)}
+      />
+
+      {/* 6. Featured Collections Cards */}
+      <FeaturedCollections
+        onSelectItem={(item) => setSelectedItem(item)}
       />
 
       {/* 7. Our Story Section */}
